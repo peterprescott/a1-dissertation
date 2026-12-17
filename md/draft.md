@@ -692,7 +692,7 @@ nothing for confirmatory data analysis to consider". But my aim has been
 also to do this exploration of the data in such a way as to create
 reusable tools [cf. @GBoeing2020b] that myself and others could continue
 to use. The code written for the purpose of this analysis is therefore
-available on [Github](https://github.com/peterprescott/nbhd) as the 
+available on [Github](https://github.com/peterprescott/archive-nbhd-2021) as the 
 installable Python module `nbhd`.
 
 ## Neighbourhoods: Residential Face-Blocks and Connected Street Networks
@@ -812,7 +812,7 @@ enclosed by the green of neighbourhood `3`. There appear to be two small
 connecting roads on the north and north-west vertices that have gone
 unnoticed. Presumably there is a bug in my implementation of the
 algorithm (for which I have now opened [an issue on the `nbhd` package's
-Github repository](https://github.com/peterprescott/nbhd/issues/1). 
+Github repository](https://github.com/peterprescott/archive-nbhd-2021/issues/1). 
 It does however provide a conveniently small connected neighbourhood
 that allows us to show (@Fig:single) and tell (@Tbl:blks) more clearly
 exactly what we are able to say about a single connected network of
